@@ -202,6 +202,7 @@ function pageSchema(page) {
         description: page.description,
         image: `${siteUrl}${page.image}`,
         inLanguage: 'en-IN',
+        ...(page.dateModified ? { dateModified: page.dateModified } : {}),
         author: { '@id': `${siteUrl}/#business` },
         publisher: { '@id': `${siteUrl}/#business` },
         about: page.secondaryKeywords.map((name) => ({ '@type': 'Thing', name })),

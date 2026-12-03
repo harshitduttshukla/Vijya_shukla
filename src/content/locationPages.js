@@ -31,6 +31,7 @@ const whatWeDo = (area) => ({
 
 const shared = {
   kind: 'service',
+  quoteType: '',
   serviceType: 'Scaffolding rental with erection and dismantling labour',
   heroCta: 'whatsapp',
   heroCtaLabel: 'WhatsApp Site Details',

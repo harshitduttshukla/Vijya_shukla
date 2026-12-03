@@ -147,22 +147,23 @@ export const seoPages = [
   {
     path: '/types-of-scaffolding',
     kind: 'article',
-    title: '8 Types of Scaffolding (With Pictures & Names)',
-    description: '8 types of scaffolding with names, real site pictures and uses: H-frame, Cuplock, tube & coupler, aluminium, mobile, trestle, cantilever, suspended.',
+    title: 'Types of Scaffolding: 8 Types With Pictures & Names',
+    description: 'The 8 types of scaffolding explained with real site pictures and names: H-frame, Cuplock, tube & coupler, aluminium, mobile, trestle, cantilever, suspended.',
+    dateModified: '2026-12-03',
     eyebrow: 'System Comparison',
     h1: '8 Types of Scaffolding: Names, Pictures & Uses',
     directAnswer: 'The 8 types of scaffolding are: 1. H-frame scaffolding, 2. Cuplock scaffolding, 3. Tube-and-coupler scaffolding, 4. Aluminium tower scaffolding, 5. Mobile scaffolding, 6. Trestle scaffolding, 7. Cantilever scaffolding and 8. Suspended scaffolding. They differ in their components and in how the structure is supported: from the ground, on wheels, from the building, or hung from above.',
     image: '/assets/images/dense-scaffolding-structure-mumbai.webp',
-    imageAlt: 'Dense modular scaffold structure illustrating multiple scaffold bays',
+    imageAlt: 'Dense modular scaffold structure showing multiple scaffold bays and lifts',
     imageWidth: 562,
     imageHeight: 1000,
     primaryKeyword: 'types of scaffolding',
-    secondaryKeywords: ['scaffolding types', '8 types of scaffolding', 'scaffolding types with pictures', 'scaffolding names', 'types of scaffolding in construction', 'scaffolding systems'],
+    secondaryKeywords: ['scaffolding types', '8 types of scaffolding', 'scaffolding types with pictures', 'scaffolding names', 'types of scaffolding in construction', 'types of scaffolding systems'],
     sections: [
       {
         heading: 'Types of scaffolding with pictures',
         paragraphs: [
-          'These photographs are from real Shukla Scaffolding work sites in Mumbai. They show the scaffolding types most often used on Indian building, repair and painting projects. Each type is explained in the table and sections below.'
+          'These photographs are from real Shukla Scaffolding work sites in Mumbai. They show the scaffolding types most often used on Indian building, repair and painting projects. Each type is explained, with its uses, advantages and limitations, in the sections below.'
         ],
         images: [
           { src: '/assets/images/scaffolding-installation-commercial-mumbai.webp', width: 1000, height: 750, alt: 'H-frame scaffolding installed around a commercial building entrance in Mumbai', caption: 'H-frame scaffolding' },
@@ -170,63 +171,107 @@ export const seoPages = [
           { src: '/assets/images/exterior-scaffolding-safety-net-mumbai.webp', width: 750, height: 1000, alt: 'MS H-frame scaffolding with safety netting on a Mumbai building', caption: 'MS H-frame scaffolding with safety net' },
           { src: '/assets/images/aluminium-mobile-scaffold-mumbai.webp', width: 750, height: 1000, alt: 'Aluminium tower scaffolding with platform at a Mumbai building entrance', caption: 'Aluminium tower scaffolding' },
           { src: '/assets/images/mobile-scaffold-platform-mumbai.webp', width: 750, height: 1000, alt: 'Mobile scaffolding platform on castors used for indoor overhead work', caption: 'Mobile scaffolding' },
-          { src: '/assets/images/industrial-stairway-scaffolding-mumbai.webp', width: 750, height: 1000, alt: 'Scaffolding stairway tower giving access between levels at an industrial site', caption: 'Scaffolding stairway access tower' }
+          { src: '/assets/images/industrial-stairway-scaffolding-mumbai.webp', width: 750, height: 1000, alt: 'Scaffolding stairway tower giving access between levels at an industrial site', caption: 'Scaffolding stairway access tower' },
+          { src: '/assets/images/cantilever-scaffolding-diagram.svg', width: 480, height: 360, alt: 'Labelled diagram of cantilever scaffolding supported on needle beams projecting from a building', caption: 'Cantilever scaffolding (diagram)' }
         ]
       },
       {
-        heading: 'Names of the 8 types of scaffolding',
-        bullets: [
-          'H-frame scaffolding: ready-made H-shaped steel frames joined with cross braces. This is the most common type for building painting and repair in Mumbai.',
-          'Cuplock scaffolding: vertical standards with cups every 500 mm that lock horizontal ledgers in place. It is used for high-rise construction and heavy-duty work.',
-          'Tube-and-coupler scaffolding: MS pipes joined with clamps (couplers). It fits irregular shapes such as domes, temples and industrial plants.',
-          'Aluminium tower scaffolding: a lightweight tower that is quick to assemble. It is used for interiors, electrical work, malls and offices.',
-          'Mobile scaffolding: a tower on lockable wheels (castors) that can be moved along a ceiling or wall on a firm, level floor.',
-          'Trestle scaffolding: a low working platform on trestles or tripods for indoor work up to about one storey.',
-          'Cantilever scaffolding: a scaffold supported on needles or brackets projecting from the building, used where the ground below is not available.',
-          'Suspended scaffolding: a platform hung from the roof with wire ropes, used for façade cleaning, glazing and high-rise repairs.'
-        ]
-      },
-      {
-        heading: 'How scaffolding types are classified',
+        heading: 'The 8 types of scaffolding explained',
         paragraphs: [
-          'Some names refer to a proprietary or modular connection system, while others describe the way a scaffold is supported. For example, Cuplock describes a modular node connection, mobile describes a tower fitted with suitable castors, and suspended describes a platform supported from above.',
-          'A project may combine ideas from more than one category. The important decision is not the label but whether the complete arrangement suits the loads, geometry, access, ground and work sequence.'
-        ]
+          'Below is each type with what it is, where it is used and what to watch for. The names are the ones used on Indian construction sites; you may also see regional or brand names for the same idea.'
+        ],
+        subsections: [
+          {
+            heading: '1. H-frame scaffolding',
+            image: { src: '/assets/images/h-frame-scaffolding-installation-mumbai.webp', width: 1000, height: 563, alt: 'Workers erecting H-frame scaffolding bays along a building in Mumbai', caption: 'H-frame scaffolding on a Mumbai site' },
+            paragraphs: [
+              'H-frame (also called frame or MS H-frame scaffolding) uses ready-made steel frames shaped like the letter H. Frames are stacked one above another and joined with cross braces, with planks or platforms laid across each lift.',
+              'It is the usual choice for society painting, plastering and façade repair because identical bays go up quickly along a straight wall. It is less flexible on curved or stepped buildings, where Cuplock or tube-and-coupler may fit better.'
+            ]
+          },
+          {
+            heading: '2. Cuplock scaffolding',
+            image: { src: '/assets/images/cuplock-scaffolding-platform-mumbai.webp', width: 750, height: 1000, alt: 'Cuplock scaffolding nodes with ledgers locked into cups', caption: 'Cuplock standards and ledgers' },
+            paragraphs: [
+              'Cuplock is a modular system. Vertical standards carry cup joints at fixed intervals, and the blade ends of horizontal ledgers are locked into those cups by a top cup that is turned and tightened. Up to four members can connect at one node without loose clamps.',
+              'It is widely used for high-rise RCC work, slab and beam shuttering support, access towers and stair towers. Because bay sizes follow the system’s fixed modules, odd dimensions may need tube-and-coupler infill.'
+            ]
+          },
+          {
+            heading: '3. Tube-and-coupler scaffolding',
+            image: { src: '/assets/images/large-scaffold-framework-mumbai.webp', width: 750, height: 1000, alt: 'Large scaffold framework built from steel tubes and couplers', caption: 'Tube-and-coupler framework' },
+            paragraphs: [
+              'Also called MS pipe and clamp scaffolding. Individual steel tubes are connected with couplers (clamps) such as right-angle, swivel and sleeve couplers. Because a coupler can be placed anywhere on a tube, the layout can follow almost any shape.',
+              'It suits industrial plants, temples, domes, chimneys and irregular façades. The trade-off is speed and skill: every joint is tightened by hand, so erection is slower and depends on experienced fitters and careful inspection.'
+            ]
+          },
+          {
+            heading: '4. Aluminium tower scaffolding',
+            image: { src: '/assets/images/aluminium-mobile-scaffold-mumbai.webp', width: 750, height: 1000, alt: 'Aluminium scaffold tower with platform and guardrails', caption: 'Aluminium tower' },
+            paragraphs: [
+              'Aluminium towers are built from lightweight frames, braces and platforms that two people can carry and assemble. They are common for interior finishing, false ceilings, electrical and HVAC work, and maintenance in malls, offices and factories.',
+              'Light weight makes them quick to move and gentle on finished floors, but it also means they must be set up exactly as the manufacturer’s instructions require, including stabilisers or outriggers at greater heights.'
+            ]
+          },
+          {
+            heading: '5. Mobile scaffolding',
+            image: { src: '/assets/images/mobile-scaffold-platform-mumbai.webp', width: 750, height: 1000, alt: 'Mobile scaffold platform on lockable castor wheels', caption: 'Mobile scaffold on castors' },
+            paragraphs: [
+              '“Mobile” describes a tower fitted with lockable castor wheels so it can be pushed to the next work position. Many mobile towers are aluminium, but steel frame towers can also be fitted with castors.',
+              'Mobile scaffolds are only for firm, level floors. Wheels must be locked during work and the tower should not be moved with people or loose material on it.'
+            ]
+          },
+          {
+            heading: '6. Trestle scaffolding',
+            paragraphs: [
+              'Trestle scaffolding is a low working platform resting on movable trestles, tripods or folding ladders. It is used inside rooms for painting, plastering and repair at modest heights.',
+              'It is cheap and simple, but is not intended for tall or external work. Platforms must still be stable, fully boarded and protected where a fall could cause injury.'
+            ]
+          },
+          {
+            heading: '7. Cantilever scaffolding',
+            image: { src: '/assets/images/cantilever-scaffolding-diagram.svg', width: 480, height: 360, alt: 'Diagram of a cantilever scaffold on needle beams with standards, ledgers, platform and ties', caption: 'Cantilever scaffold schematic' },
+            paragraphs: [
+              'A cantilever scaffold is built on needles, beams or brackets that project out from the building, so the scaffold does not stand on the ground below. It is used above busy roads, shopfronts, podiums, canopies or weak ground.',
+              'Because loads go back into the building structure, it needs a site-specific design and verified anchorage. Read the full cantilever scaffolding guide for components and safety.'
+            ]
+          },
+          {
+            heading: '8. Suspended scaffolding',
+            image: { src: '/assets/images/facade-access-scaffolding-mumbai.webp', width: 750, height: 1000, alt: 'Tall building façade where suspended access may be considered', caption: 'Tall façade access' },
+            paragraphs: [
+              'A suspended scaffold is a platform (often called a cradle or gondola) hung by wire ropes from roof-level supports and raised or lowered with hoists. It is used for façade glazing, cleaning, painting and inspection on tall buildings.',
+              'It needs certified suspension equipment, independent fall-arrest lines for workers, and a rescue plan. Roof supports or counterweights must be checked before each use.'
+            ]
+          }
+        ],
+        callout: 'Need H-frame, Cuplock, pipes and clamps or an aluminium tower for a Mumbai site? Share the height and location and we will suggest the right system.',
+        calloutWhatsApp: 'Hello Shukla Scaffolding, I read the types of scaffolding guide and need scaffolding for my site.'
       },
       {
-        heading: 'Eight common types of scaffolding',
+        heading: 'Scaffolding types comparison table',
+        paragraphs: [
+          'Use this table to compare the scaffolding types at a glance. The best choice always depends on the actual site, height, loads and duration.'
+        ],
         table: {
-          headers: ['Type', 'How it is arranged', 'Common applications'],
+          headers: ['Scaffolding type', 'Typical applications', 'Advantages', 'Limitations'],
           rows: [
-            ['H-frame scaffolding', 'Prefabricated frames connected by braces and platform supports', 'Repeated façade bays, renovation and general access'],
-            ['Cuplock scaffolding', 'Standards and ledgers lock at modular cup connection points', 'Construction, industrial access, stairways and layouts needing modular flexibility'],
-            ['Tube-and-coupler scaffolding', 'Individual tubes connected with purpose-made couplers', 'Irregular shapes and layouts requiring site-specific flexibility'],
-            ['Aluminium tower', 'Lightweight modular tower components', 'Suitable indoor and outdoor maintenance or installation tasks'],
-            ['Mobile scaffolding', 'A suitable tower or platform structure on lockable castors', 'Tasks that require repeated repositioning on firm, level surfaces'],
-            ['Trestle scaffolding', 'A low platform supported on trestles or tripods', 'Limited-height interior work where permitted and properly arranged'],
-            ['Cantilever scaffolding', 'Standards or platforms supported away from the ground by designed needles or brackets', 'Sites where the ground below cannot support ordinary standards'],
-            ['Suspended scaffolding', 'A platform suspended from roof-level supports using ropes or similar suspension systems', 'Façade access, inspection and work on tall structures']
+            ['H-frame', 'Building painting, plastering, façade repair', 'Fast to erect in repeated bays; familiar to most site crews', 'Less flexible on curved or irregular shapes'],
+            ['Cuplock', 'High-rise RCC work, shuttering support, stair and access towers', 'Strong modular nodes; few loose fittings; handles heavy loads', 'Fixed module sizes; heavier components to handle'],
+            ['Tube and coupler', 'Industrial plants, domes, temples, irregular façades', 'Fits almost any geometry; tubes can be cut and joined at any angle', 'Slower to erect; quality depends on fitter skill and inspection'],
+            ['Aluminium tower', 'Interiors, ceilings, electrical and maintenance work', 'Lightweight, quick to assemble and shift, does not mark floors', 'Lower load capacity; needs stabilisers and correct assembly'],
+            ['Mobile', 'Work that moves along a ceiling or wall', 'Repositions without dismantling', 'Only on firm, level floors; wheels must be locked during use'],
+            ['Trestle', 'Low indoor painting and repair', 'Cheap and simple to set up', 'Limited height; not for external or heavy work'],
+            ['Cantilever', 'Above roads, shopfronts, podiums or weak ground', 'Keeps the ground below clear', 'Needs a site-specific design and a verified supporting structure'],
+            ['Suspended', 'High-rise façade glazing, cleaning, painting', 'Reaches tall façades without a full-height scaffold', 'Needs certified hoists, ropes, roof supports and a rescue plan']
           ]
         }
       },
       {
-        heading: 'Supported, mobile, cantilever and suspended systems',
+        heading: 'How scaffolding types are classified',
         paragraphs: [
-          'Ground-supported systems transfer most vertical loads to a foundation below the scaffold. Mobile towers also rely on the ground, but their castors and narrow geometry introduce specific stability and movement controls. Cantilever scaffolds transfer loads into a designed supporting structure. Suspended scaffolds hang from roof-level or overhead supports.',
-          'Because these load paths are different, changing from one type to another is not a simple material substitution. Support capacity, restraint, access, rescue planning and competent design must be considered.'
-        ]
-      },
-      {
-        heading: 'How to compare scaffold systems',
-        bullets: [
-          'Required working height and length of the work face',
-          'Available ground area, bearing surface and obstructions',
-          'Workers, tools and material loads expected on each platform',
-          'Need for stairways, ladders, loading bays or multiple levels',
-          'Building shape and positions available for ties or anchors',
-          'Frequency of alteration or relocation during the project',
-          'Exposure to weather, public areas, traffic and electrical hazards',
-          'Availability of compatible components and competent labour'
+          'Some names refer to a connection system (H-frame, Cuplock, tube and coupler), some to the material (aluminium, MS steel, bamboo) and others to the way the scaffold is supported (ground-supported, mobile, cantilever, suspended). That is why lists of “types of scaffolding” differ between sources.',
+          'Ground-supported systems pass loads down to a base below. Mobile towers also rest on the ground, but their castors and narrow base need extra stability controls. Cantilever scaffolds pass loads into the building through projecting supports, and suspended scaffolds hang from roof-level supports. Because these load paths are different, swapping one type for another is not a simple material substitution.'
         ]
       },
       {
@@ -244,6 +289,26 @@ export const seoPages = [
         }
       },
       {
+        heading: 'How to choose between scaffolding types',
+        bullets: [
+          'Required working height and length of the work face',
+          'Available ground area, bearing surface and obstructions',
+          'Workers, tools and material loads expected on each platform',
+          'Need for stairways, ladders, loading bays or multiple levels',
+          'Building shape and positions available for ties or anchors',
+          'Frequency of alteration or relocation during the project',
+          'Exposure to weather, public areas, traffic and electrical hazards',
+          'Availability of compatible components and competent labour'
+        ],
+        linksLabel: 'Compare in detail',
+        links: [
+          { path: '/blog/cuplock-vs-h-frame-scaffolding', label: 'Cuplock vs H-frame scaffolding' },
+          { path: '/blog/aluminium-vs-ms-scaffolding', label: 'aluminium vs MS scaffolding' },
+          { path: '/scaffolding-material-parts', label: 'scaffolding parts and their names' },
+          { path: '/scaffolding-safety', label: 'scaffolding safety guide' }
+        ]
+      },
+      {
         heading: 'Which scaffolding type should you choose?',
         paragraphs: [
           'Choose only after defining the work. Repetitive façade access may suit H-frames, while a modular Cuplock arrangement may be useful for more varied bay layouts or access structures. A mobile aluminium tower may suit appropriate short-duration work on a firm, level floor. Special cantilever or suspended access needs a specialist assessment.',
@@ -253,17 +318,22 @@ export const seoPages = [
         links: [
           { path: '/scaffolding-rental-mumbai', label: 'scaffolding on rent in Mumbai' },
           { path: '/aluminium-scaffolding-on-rent-mumbai', label: 'aluminium mobile tower on rent' },
-          { path: '/h-frame-scaffolding', label: 'H-frame scaffolding' }
+          { path: '/h-frame-scaffolding', label: 'H-frame scaffolding' },
+          { path: '/cuplock-scaffolding', label: 'Cuplock scaffolding' },
+          { path: '/cantilever-scaffolding', label: 'cantilever scaffolding guide' }
         ]
       }
     ],
     faqs: [
-      { question: 'What are the eight types of scaffolding?', answer: 'A useful overview includes H-frame, Cuplock, tube-and-coupler, aluminium tower, mobile, trestle, cantilever and suspended scaffolding. Other classifications also exist.' },
+      { question: 'What are the 8 types of scaffolding?', answer: 'The 8 types of scaffolding are H-frame, Cuplock, tube-and-coupler, aluminium tower, mobile, trestle, cantilever and suspended scaffolding. Other classifications also exist, for example by material (steel, aluminium, bamboo).' },
+      { question: 'Which type of scaffolding is most used in India?', answer: 'For building painting and repair, H-frame (MS frame) scaffolding is very common. For high-rise RCC construction and shuttering support, Cuplock is widely used. Tube-and-coupler is used where shapes are irregular.' },
       { question: 'Which scaffold is best for building façades?', answer: 'There is no universal best type. H-frame, Cuplock or tube-and-coupler systems may be considered depending on façade geometry, loads, access, ties and the work sequence.' },
+      { question: 'What is the difference between Cuplock and H-frame scaffolding?', answer: 'H-frame uses ready-made H-shaped frames joined with braces, suited to repeated straight bays. Cuplock uses separate standards and ledgers locked at cup joints, which gives more layout flexibility and higher load capacity.' },
       { question: 'Are mobile and aluminium scaffolding the same?', answer: 'Not always. Mobile describes the ability to move on castors; aluminium describes the principal material. Many mobile towers are aluminium, but the terms identify different characteristics.' },
+      { question: 'What is the difference between cantilever and suspended scaffolding?', answer: 'A cantilever scaffold stands on beams or brackets projecting from the building. A suspended scaffold is a platform hung on ropes from roof-level supports and moved up and down with hoists.' },
       { question: 'Can different scaffold systems be mixed?', answer: 'Components should not be mixed unless compatibility and structural integrity are confirmed by a competent person and the system instructions allow it.' }
     ],
-    relatedPaths: ['/h-frame-scaffolding', '/cuplock-scaffolding', '/aluminium-scaffolding', '/cantilever-scaffolding', '/suspended-scaffolding']
+    relatedPaths: ['/h-frame-scaffolding', '/cuplock-scaffolding', '/aluminium-scaffolding', '/cantilever-scaffolding', '/suspended-scaffolding', '/scaffolding-rental-mumbai']
   },
   {
     path: '/scaffolding-material-parts',
@@ -351,84 +421,175 @@ export const seoPages = [
   {
     path: '/h-frame-scaffolding',
     kind: 'article',
-    title: 'What Is H-Frame Scaffolding? Parts, Uses & Rent in Mumbai',
-    description: 'What is H-frame scaffolding? Learn its parts, uses, advantages and limits with real site photos, plus H-frame scaffolding on rent in Mumbai with labour.',
+    quoteType: 'h-frame',
+    title: 'H Frame Scaffolding: Parts, Uses & Rental in Mumbai',
+    description: 'What an H frame scaffold is, its parts, uses, pros and cons, H-frame vs Cuplock and safety, with real site photos. H-frame scaffolding on rent in Mumbai.',
+    dateModified: '2026-12-03',
     eyebrow: 'Modular Access System',
-    h1: 'H-Frame Scaffolding: Uses, Benefits & Rental in Mumbai',
-    directAnswer: 'H-frame scaffolding is a modular supported system built from prefabricated steel frames connected with cross braces and platform-supporting members. It is commonly considered for repeated access bays along façades, renovation areas and general construction work.',
+    h1: 'H-Frame Scaffolding: Parts, Uses, Safety & Rental in Mumbai',
+    directAnswer: 'H-frame scaffolding (also called an H frame scaffold or MS frame scaffolding) is a supported scaffold built from ready-made steel frames shaped like the letter H. Frames are stacked one above another, joined with cross braces and coupling pins, and boarded with platforms at each working level. It is one of the most common systems for building painting, plastering and façade repair in India.',
     image: '/assets/images/scaffolding-installation-commercial-mumbai.webp',
-    imageAlt: 'H-frame scaffold bays installed around a commercial building in Mumbai',
+    imageAlt: 'H-frame scaffold bays installed around a commercial building entrance in Mumbai',
     imageWidth: 1000,
     imageHeight: 750,
     primaryKeyword: 'H frame scaffolding',
-    secondaryKeywords: ['H frame scaffolding Mumbai', 'H frame scaffolding rental', 'MS H frame scaffolding'],
+    secondaryKeywords: ['H frame scaffold', 'scaffolding H frame', 'H frame scaffolding rental', 'H frame scaffolding uses', 'MS H frame scaffolding'],
     sections: [
       {
-        heading: 'How H-frame scaffolding works',
+        heading: 'What is H-frame scaffolding?',
         paragraphs: [
-          'Each prefabricated frame creates a pair of vertical supports. Frames are placed at planned bay intervals and connected with cross braces or other compatible members. Platforms are supported at the required levels, while base components, ties and edge protection complete the arrangement according to the site plan.',
-          'The repeating frame geometry can make assembly straightforward for suitable elevations. It does not remove the need to confirm foundations, bay spacing, bracing, ties, access and loading.'
+          'Each H-frame is a welded steel unit with two vertical legs joined by one or more horizontal members, so from the front it looks like the letter H. Two frames placed opposite each other and connected with a pair of cross braces form one scaffold bay. Repeating bays along a wall, and stacking frames on top of each other with coupling pins, builds the scaffold up to the required length and height.',
+          'Because the frames are prefabricated, a trained crew does not have to measure and clamp every joint as with pipe-and-clamp scaffolding. That makes the scaffolding H frame system fast to erect and dismantle on regular, straight façades, which is why it is so widely used for residential societies and commercial buildings.'
+        ],
+        images: [
+          { src: '/assets/images/h-frame-scaffolding-installation-mumbai.webp', width: 1000, height: 563, alt: 'Workers erecting H-frame scaffolding bays along a building in Mumbai', caption: 'H-frame scaffolding being erected' },
+          { src: '/assets/images/exterior-scaffolding-safety-net-mumbai.webp', width: 750, height: 1000, alt: 'MS H-frame scaffolding with green safety netting on a Mumbai building façade', caption: 'MS H-frame scaffold with safety net' },
+          { src: '/assets/images/scaffolding-installation-commercial-mumbai.webp', width: 1000, height: 750, alt: 'H-frame scaffolding around a commercial building entrance with a clear walkway', caption: 'H-frame at a commercial entrance' }
         ]
       },
       {
-        heading: 'Main H-frame components',
+        heading: 'Parts of H-frame scaffolding',
+        paragraphs: [
+          'A complete H frame scaffold needs more than frames. These are the main components and what each one does:'
+        ],
+        subsections: [
+          {
+            heading: 'H-frames (main frames and walk-through frames)',
+            paragraphs: [
+              'The main frames carry the load down to the base. Walk-through frames have a taller opening so people can pass through a bay at ground level, which is useful at shop entrances and gates.'
+            ]
+          },
+          {
+            heading: 'Cross braces and coupling pins',
+            paragraphs: [
+              'Cross braces connect two frames diagonally and stop the bay from swaying or racking. Coupling (joint) pins locate one frame on top of the frame below. Braces and pins should be from the same system as the frames.'
+            ]
+          },
+          {
+            heading: 'Base plates and base jacks',
+            paragraphs: [
+              'Base plates spread the load onto the ground or a sole board. Adjustable base jacks are used to level the scaffold on uneven ground. On slab shuttering work, U-jacks (head jacks) at the top of frames can support formwork beams.'
+            ]
+          },
+          {
+            heading: 'Platforms, guardrails and access',
+            paragraphs: [
+              'Steel or timber planks form the working platform at each level. Guardrails and toe boards protect workers and stop tools falling. Ladders or stair units give safe access between levels instead of climbing the frames.'
+            ]
+          },
+          {
+            heading: 'Ties and safety netting',
+            paragraphs: [
+              'Ties connect the scaffold to the building at planned intervals so it cannot lean away from the wall. Safety netting on the outside face catches debris, which matters on busy Mumbai streets and in housing societies.'
+            ]
+          }
+        ],
+        linksLabel: 'All scaffolding parts explained',
+        links: [
+          { path: '/scaffolding-material-parts', label: 'scaffolding material and parts guide' }
+        ]
+      },
+      {
+        heading: 'Uses of H-frame scaffolding',
         bullets: [
-          'Prefabricated H-frames or walk-through frames',
-          'Compatible cross braces and locking pins',
-          'Base plates or adjustable base jacks where specified',
-          'Ledgers, transoms or platform-supporting members used by the system',
-          'Working platforms or decks',
-          'Ties, anchors and other required restraints',
-          'Guardrails, toe boards and planned ladder or stair access'
-        ]
-      },
-      {
-        heading: 'Common uses of H-frame scaffolding',
+          'Exterior painting and repainting of residential societies and commercial buildings',
+          'Plastering, waterproofing and crack repair on building façades',
+          'Masonry, block work and façade cladding access',
+          'Interior work in high-ceiling halls, lobbies, malls and factories',
+          'Shuttering support for slabs and beams, when used with base jacks and U-jacks as per the site plan',
+          'Temporary access towers and walkways at shop fronts and entrances (using walk-through frames)'
+        ],
         paragraphs: [
-          'H-frames are often used for exterior plastering, painting, façade repair, waterproofing, masonry access, residential renovation and commercial building work. Walk-through frame variants can help preserve a passage route within a planned scaffold bay.',
-          'Suitability decreases where geometry is highly irregular, where obstructions prevent standard bay spacing, or where the scaffold needs complex changes in direction. A more flexible modular or tube-and-coupler layout may then be considered.'
+          'H-frame works best on straight, regular walls. On curved façades, domes, stepped buildings or plant structures, Cuplock or tube-and-coupler scaffolding usually fits better. Typical uses of H-frame scaffolding include:'
+        ],
+        linksLabel: 'Related guides',
+        links: [
+          { path: '/blog/scaffolding-for-society-painting-mumbai', label: 'scaffolding for society painting in Mumbai' },
+          { path: '/types-of-scaffolding', label: 'other types of scaffolding' }
         ]
       },
       {
-        heading: 'Advantages and limitations',
+        heading: 'Advantages and limitations of H-frame scaffolding',
         table: {
-          headers: ['Potential advantage', 'Important limitation'],
+          headers: ['Advantages', 'Limitations'],
           rows: [
-            ['Repeating prefabricated frames can simplify suitable façade layouts', 'Fixed frame dimensions can be less flexible around irregular shapes'],
-            ['Components are easy to recognise within one compatible system', 'Parts from unrelated systems must not be assumed compatible'],
-            ['Multiple platform levels can be planned', 'Loads, ties and access still require project-specific planning'],
-            ['Material can be rented for a defined project period', 'Rental quantity and duration must allow for the complete configuration']
+            ['Fast to erect and dismantle on regular façades', 'Fixed frame sizes are less flexible around curves and odd shapes'],
+            ['Fewer loose fittings than pipe-and-clamp scaffolding', 'Parts from different frame systems are often not compatible'],
+            ['Familiar to most site crews in India', 'Climbing frames instead of using ladders is a common unsafe practice'],
+            ['Walk-through frames keep entrances usable', 'Heavy loads, tall heights or long durations need project-specific planning'],
+            ['Easy to count, transport and rent for a fixed period', 'Rented quantity must include braces, pins, bases, platforms and ties, not only frames']
           ]
         }
       },
       {
-        heading: 'H-frame versus Cuplock scaffolding',
+        heading: 'H-frame vs Cuplock scaffolding',
+        table: {
+          headers: ['Point', 'H-frame scaffolding', 'Cuplock scaffolding'],
+          rows: [
+            ['How it is built', 'Prefabricated H-shaped frames joined by cross braces', 'Separate standards and ledgers locked at cup joints'],
+            ['Speed on straight walls', 'Very fast', 'Fast, but more pieces per bay'],
+            ['Layout flexibility', 'Limited to frame sizes', 'More flexible; up to four ledgers per node'],
+            ['Typical use', 'Painting, plastering, façade repair, interiors', 'High-rise RCC work, heavy shuttering support, stair towers'],
+            ['Choosing', 'Regular façades and maintenance work', 'Varied layouts and heavier construction duty']
+          ]
+        },
         paragraphs: [
-          'H-frame systems build repeated bays from prefabricated frames and braces. Cuplock systems build bays from separate standards and ledgers that lock at modular nodes. H-frame can be efficient for regular elevations, while Cuplock can offer more layout flexibility and connection directions.',
-          'Neither system is automatically better. The decision depends on geometry, duty, working levels, access, available components, erection sequence and the competent person’s assessment.'
+          'Both systems are common on Mumbai sites. Neither is better in every case: the right choice depends on the building shape, work, loads, height and duration. The main differences are:'
+        ],
+        linksLabel: 'Compare in detail',
+        links: [
+          { path: '/blog/cuplock-vs-h-frame-scaffolding', label: 'Cuplock vs H-frame: full comparison' },
+          { path: '/cuplock-scaffolding', label: 'Cuplock scaffolding guide' }
         ]
       },
       {
-        heading: 'H-frame scaffolding rental in Mumbai',
+        heading: 'H-frame scaffolding safety checks',
+        bullets: [
+          'Place base plates or jacks on firm, level ground or sole boards; never on loose bricks or drain covers',
+          'Fit both cross braces in every bay and lock every coupling pin',
+          'Tie the scaffold to the building at the intervals in the site plan, and do not remove ties without approval',
+          'Fully board each working platform and fit guardrails and toe boards',
+          'Use ladders or stair units for access instead of climbing the frames',
+          'Do not mix frames, braces or pins from different systems unless compatibility is confirmed',
+          'Inspect after erection, at regular intervals, and after heavy rain or strong wind, especially in the monsoon'
+        ],
+        linksLabel: 'More on safety',
+        links: [
+          { path: '/scaffolding-safety', label: 'scaffolding safety and inspection guide' }
+        ]
+      },
+      {
+        heading: 'H-frame scaffolding on rent in Mumbai',
         paragraphs: [
-          'Shukla Scaffolding provides H-frame and MS H-frame material on rent or sale for suitable work across Mumbai, Thane and Navi Mumbai. Erection and dismantling labour can be included as a separate project scope.',
-          'For a quotation, share the site location, elevation length and height, intended work, required duration, access restrictions and whether platforms, ladders or other components are required.'
+          'Shukla Scaffolding provides H-frame and MS H-frame scaffolding on rent or sale across Mumbai, Thane and Navi Mumbai from its yard in Sakinaka. Erection and dismantling labour can be included, or you can take material only.',
+          'For an H frame scaffolding rental quote, share the site location, wall length and height, the work to be done, how long you need it, access restrictions, and whether you need platforms, ladders and safety netting. Photos of the building help.'
+        ],
+        callout: 'Need H-frame scaffolding for a society, shop or building in Mumbai? Call or WhatsApp with the height, length and location.',
+        calloutWhatsApp: 'Hello Shukla Scaffolding, I need H-frame scaffolding on rent. Site location, height and length:',
+        linksLabel: 'Rental and labour',
+        links: [
+          { path: '/scaffolding-rental-mumbai', label: 'all scaffolding on rent in Mumbai' },
+          { path: '/scaffolding-labour-mumbai', label: 'H-frame erection and dismantling labour' },
+          { path: '/blog/scaffolding-rent-price-mumbai', label: 'what decides scaffolding rent' }
         ]
       }
     ],
     faqs: [
-      { question: 'What is H-frame scaffolding?', answer: 'It is a supported modular scaffold assembled from prefabricated frames connected with compatible braces and other system components.' },
-      { question: 'Where is H-frame scaffolding commonly used?', answer: 'It is commonly considered for regular building façades, painting, plastering, repair, renovation and suitable general construction access.' },
-      { question: 'What is MS H-frame scaffolding?', answer: 'MS H-frame scaffolding uses mild-steel prefabricated frames. The complete system also needs compatible braces, bases, platforms, restraints and access components.' },
-      { question: 'Can H-frame scaffolding be rented in Mumbai?', answer: 'Yes. Shukla Scaffolding offers H-frame and MS H-frame material on rent or sale, subject to project requirements and availability.' },
-      { question: 'Is H-frame better than Cuplock?', answer: 'Not universally. H-frame can suit regular repeated bays, while Cuplock can offer different modular layout options. Site requirements determine the choice.' }
+      { question: 'What is H-frame scaffolding?', answer: 'H-frame scaffolding is a supported scaffold built from prefabricated steel frames shaped like the letter H, joined with cross braces and coupling pins, with platforms at each working level.' },
+      { question: 'What is H-frame scaffolding used for?', answer: 'It is mainly used for building painting, plastering, façade repair, waterproofing, masonry and interior high-ceiling work. With base jacks and U-jacks it can also support slab shuttering as per the site plan.' },
+      { question: 'What are the parts of H-frame scaffolding?', answer: 'The main parts are H-frames or walk-through frames, cross braces, coupling pins, base plates or base jacks, platforms or planks, guardrails, toe boards, ladders, ties and, where needed, safety netting.' },
+      { question: 'What is MS H-frame scaffolding?', answer: 'MS H-frame scaffolding is H-frame scaffolding made from mild steel. MS is the most common material for H-frames used on Indian sites.' },
+      { question: 'Is H-frame better than Cuplock?', answer: 'Not in every case. H-frame is usually faster on straight, regular façades. Cuplock gives more layout flexibility and is preferred for heavier construction work and shuttering support.' },
+      { question: 'Can I get H-frame scaffolding on rent in Mumbai?', answer: 'Yes. Shukla Scaffolding rents H-frame and MS H-frame scaffolding across Mumbai, Thane and Navi Mumbai, with or without erection and dismantling labour. Call or WhatsApp +91 99873 17357 with your site details.' },
+      { question: 'How much does H-frame scaffolding rent cost?', answer: 'Rent depends on the number of frames and accessories, rental period, transport and whether labour is included, so there is no single rate. Share your site details for a project-specific quote.' }
     ],
-    relatedPaths: ['/cuplock-scaffolding', '/scaffolding-material-parts', '/scaffolding-rental-mumbai', '/scaffolding-safety']
+    relatedPaths: ['/cuplock-scaffolding', '/blog/cuplock-vs-h-frame-scaffolding', '/scaffolding-rental-mumbai', '/scaffolding-safety']
   },
   {
     path: '/cuplock-scaffolding',
     kind: 'article',
-    title: 'Cuplock Scaffolding: Parts, Uses & Rent in Mumbai',
+    title: 'Cuplock Scaffolding on Rent in Mumbai: Parts & Uses',
+    quoteType: 'cuplock',
     description: 'Understand Cuplock scaffolding components, connections, applications, benefits, limitations and the information needed for Mumbai rental or supply.',
     eyebrow: 'Modular Scaffold System',
     h1: 'Cuplock Scaffolding: Complete Guide & Rental in Mumbai',
@@ -488,8 +649,16 @@ export const seoPages = [
       {
         heading: 'Cuplock scaffolding rental in Mumbai',
         paragraphs: [
-          'Shukla Scaffolding supplies Cuplock components, ladders and suitable stairway arrangements on rent or sale for Mumbai projects. Erection and dismantling labour can be discussed with the material requirement.',
+          'Shukla Scaffolding gives Cuplock scaffolding on rent in Mumbai, Thane and Navi Mumbai, and also supplies Cuplock components, ladders and suitable stairway arrangements for sale. Erection and dismantling labour can be included with the material, or you can rent material only.',
           'Send the site location, intended application, working height, approximate plan dimensions, platform levels and project duration. If the scaffold has unusual geometry or duty requirements, flag them at the start of the enquiry.'
+        ],
+        callout: 'Need Cuplock scaffolding on rent? Call or WhatsApp with the site location, height, area and dates.',
+        calloutWhatsApp: 'Hello Shukla Scaffolding, I need Cuplock scaffolding on rent. Site location, height and dates:',
+        linksLabel: 'Rental details',
+        links: [
+          { path: '/scaffolding-rental-mumbai', label: 'all scaffolding rental services' },
+          { path: '/blog/scaffolding-rent-price-mumbai', label: 'what decides Cuplock rental cost' },
+          { path: '/scaffolding-labour-mumbai', label: 'Cuplock erection labour' }
         ]
       }
     ],
@@ -497,7 +666,8 @@ export const seoPages = [
       { question: 'What is Cuplock scaffolding?', answer: 'Cuplock is a modular system that connects ledgers to standards at cup-shaped nodes positioned at regular vertical intervals.' },
       { question: 'What is Cuplock scaffolding used for?', answer: 'It can be used for suitable access scaffolds, working platforms, stairways and other modular arrangements planned for the project.' },
       { question: 'Is Cuplock suitable for construction projects?', answer: 'It can be suitable, but the configuration, loading, foundation, access and restraints must match the specific project.' },
-      { question: 'Can Cuplock scaffolding be rented in Mumbai?', answer: 'Yes. Shukla Scaffolding provides selected Cuplock material on rent or sale with erection and dismantling labour where required.' },
+      { question: 'Can Cuplock scaffolding be rented in Mumbai?', answer: 'Yes. Shukla Scaffolding gives Cuplock scaffolding on rent across Mumbai, Thane and Navi Mumbai, with erection and dismantling labour where required. Material is also available for sale.' },
+      { question: 'What decides the Cuplock scaffolding rental cost?', answer: 'The quantity of standards, ledgers and accessories (worked out from height, area and levels), the rental duration, transport to the site and whether labour is included. Share these details for a project-specific quote.' },
       { question: 'What is the difference between H-frame and Cuplock scaffolding?', answer: 'H-frame uses prefabricated frames and braces; Cuplock uses standards and ledgers joined at modular cup nodes. Their layout flexibility and component sets differ.' }
     ],
     relatedPaths: ['/h-frame-scaffolding', '/scaffolding-material-parts', '/scaffolding-rental-mumbai', '/scaffolding-safety']
@@ -697,6 +867,11 @@ export const seoPages = [
           'Check for basements, drains, voids, soft fill, slopes and surfaces that may settle.',
           'Use base plates, sole arrangements or adjustable components as specified—not loose blocks or improvised packing.',
           'Confirm that roof, floor, bracket or suspension support points can resist the loads imposed on them.'
+        ],
+        linksLabel: 'When the ground cannot be used',
+        links: [
+          { path: '/cantilever-scaffolding', label: 'cantilever scaffold design and safety' },
+          { path: '/suspended-scaffolding', label: 'suspended scaffolding' }
         ]
       },
       {
@@ -773,77 +948,171 @@ export const seoPages = [
   {
     path: '/cantilever-scaffolding',
     kind: 'article',
-    title: 'Cantilever Scaffolding: Uses, Support & Safety Guide',
-    description: 'Learn what cantilever scaffolding is, how it is supported, where it may be used, its benefits, limitations and why competent design is essential.',
+    title: 'Cantilever Scaffolding: Design, Components & Uses',
+    description: 'What cantilever scaffolding is, how a cantilever scaffold works, its components and design inputs, uses, pros and cons, and key safety checks, with a diagram.',
+    dateModified: '2026-12-03',
     eyebrow: 'Special Support Arrangement',
-    h1: 'Cantilever Scaffolding: What It Is & Where It Is Used',
-    directAnswer: 'Cantilever scaffolding is supported by designed needles, beams, brackets or another structural arrangement projecting from a building instead of relying only on standards founded directly below the work face. It is considered where the ground is obstructed, unavailable or unsuitable for an ordinary supported scaffold.',
+    h1: 'Cantilever Scaffolding: Design, Components, Uses & Safety',
+    directAnswer: 'Cantilever scaffolding is a scaffold that is not founded on the ground directly below the work. Instead it stands on needles, beams or brackets that project out from the building and are anchored or propped back into a verified part of the structure. It is used where the ground below is a road, shopfront, podium, canopy or weak soil that cannot carry ordinary standards.',
     image: '/assets/images/narrow-access-scaffolding-mumbai.webp',
-    imageAlt: 'Narrow building access area where scaffold support needs careful planning',
+    imageAlt: 'Narrow building access area in Mumbai where scaffold support from the ground is limited',
     imageWidth: 750,
     imageHeight: 1000,
     primaryKeyword: 'cantilever scaffolding',
-    secondaryKeywords: ['cantilever scaffold uses', 'cantilever scaffold components', 'cantilever scaffold safety'],
+    secondaryKeywords: ['cantilever scaffold', 'cantilever scaffolding design', 'cantilever scaffold design', 'cantilever scaffold components', 'cantilever scaffold safety'],
     sections: [
       {
-        heading: 'How cantilever scaffolding works',
+        heading: 'What is cantilever scaffolding?',
         paragraphs: [
-          'The supporting arrangement transfers scaffold loads back into a suitable part of the building or another designed support. The projecting member creates a base outside the structure from which standards, platforms or scaffold bays can be erected.',
-          'This changes the load path compared with a normal ground-supported scaffold. The supporting structure, connections, leverage, uplift, stability and erection sequence must therefore be assessed and designed for the actual configuration.'
+          'A cantilever is a member fixed at one end and free at the other, like a balcony slab. In cantilever scaffolding, steel needles or beams are passed out through openings or fixed to the floor slab, and the scaffold is built on their projecting ends. The inner ends are held down by anchors, props or counterweights so the needle cannot tip.',
+          'The result is a scaffold that starts at an upper floor instead of at ground level. Everything below the needles (a footpath, road, shop entrance or neighbouring property) can stay open.'
+        ],
+        images: [
+          { src: '/assets/images/cantilever-scaffolding-diagram.svg', width: 480, height: 360, alt: 'Labelled cantilever scaffolding diagram showing needle beam, anchor, standards, ledgers, working platform, guardrail and tie', caption: 'How a cantilever scaffold is supported (schematic, not to scale)' }
         ]
       },
       {
-        heading: 'Main components and load path',
-        bullets: [
-          'Designed needles, beams, brackets or proprietary cantilever supports',
-          'Connections or anchorage into a verified supporting structure',
-          'Standards, ledgers, transoms and braces forming the scaffold above',
-          'Platforms, access and edge protection',
-          'Ties, back-propping, counteraction or other restraints specified by the design'
+        heading: 'How a cantilever scaffold works',
+        paragraphs: [
+          'Loads from workers, tools and materials on the platform travel down the standards into the projecting needle. The needle acts like a lever over its bearing point at the slab edge: the outer end is pushed down, so the inner end tries to lift. That uplift must be resisted by anchors, back-props between floors, or another arrangement shown in the design.',
+          'Because the building now carries the scaffold, the floor slab or beam it bears on, the anchors and the connections all become part of the temporary works. This is the key difference from a normal ground-supported scaffold, where loads simply go down into a base plate on firm ground.'
         ]
       },
       {
-        heading: 'Where cantilever scaffolding may be considered',
-        bullets: [
-          'Busy ground-level routes that must remain clear',
-          'Weak or obstructed ground immediately below the work',
-          'Upper-storey work where support can be taken from a suitable structure',
-          'Project geometry that prevents ordinary standards from reaching the ground',
-          'Areas above canopies, setbacks or other building projections'
+        heading: 'Types of cantilever scaffolding',
+        subsections: [
+          {
+            heading: 'Single-frame (needle) type',
+            paragraphs: [
+              'Needles are passed through window or wall openings and the scaffold standards stand on their outer ends. The scaffold is also tied to the wall. This is the arrangement usually shown in civil engineering textbooks.'
+            ]
+          },
+          {
+            heading: 'Independent or double-frame type',
+            paragraphs: [
+              'Two rows of standards are built on the projecting needles, forming a scaffold that is braced in itself and tied back to the building. It is used where a wider working platform or more lifts are needed above the cantilever level.'
+            ]
+          },
+          {
+            heading: 'Bracket and proprietary cantilever systems',
+            paragraphs: [
+              'Some systems use steel brackets bolted to the slab edge, or manufacturer-designed cantilever beams with their own connection details. These must be used exactly as the supplier’s instructions and the project design state.'
+            ]
+          }
         ]
+      },
+      {
+        heading: 'Main components of cantilever scaffolding',
+        bullets: [
+          'Needles or cantilever beams: steel sections that project from the building and carry the scaffold',
+          'Anchorage or back-propping: anchors, props between floors or other restraint that holds down the inner end of each needle',
+          'Bearing or packing at the slab edge: spreads the load where the needle rests on the structure',
+          'Standards, ledgers and transoms: the scaffold frame built on the needles (Cuplock, tube and coupler or frame components)',
+          'Bracing: diagonal members that stop the scaffold racking sideways',
+          'Ties: connections from the scaffold back to the building at the spacing set in the design',
+          'Working platforms, toe boards and guardrails at each working level',
+          'Debris netting, fans or a protection deck to stop falling objects reaching the public area below'
+        ],
+        linksLabel: 'Learn the parts',
+        links: [
+          { path: '/scaffolding-material-parts', label: 'scaffolding parts and their names' },
+          { path: '/cuplock-scaffolding', label: 'Cuplock scaffolding' }
+        ]
+      },
+      {
+        heading: 'Cantilever scaffold design: what the designer needs to know',
+        paragraphs: [
+          'Cantilever scaffolding is temporary works and should be designed by a competent engineer for the actual building. Typical design checks cover the strength and condition of the supporting slab or beam, needle size and spacing, the anchorage or back-prop that resists uplift, the scaffold above, tie positions, platform loads and wind.',
+          'This guide does not give load tables or member sizes: those depend on the specific structure, height, components and use. Before a design is prepared, the following site information is normally collected:'
+        ],
+        bullets: [
+          'Building drawings or a survey of the floor where needles will bear, including slab thickness and edge details',
+          'The height and length of scaffold needed above the cantilever level',
+          'The work to be done (painting, repair, glazing, masonry) and the materials stored on platforms',
+          'What must stay clear below: road, footpath, shop entrance, podium or neighbouring property',
+          'Access for workers and materials, and whether netting or sheeting is needed',
+          'How long the scaffold will stay up, including the monsoon'
+        ]
+      },
+      {
+        heading: 'Where cantilever scaffolding is used',
+        bullets: [
+          'Building façades directly above busy roads or footpaths that must stay open',
+          'Commercial buildings with shops or entrances at ground level',
+          'Upper floors above a podium, car park deck, canopy or setback',
+          'Sites where the ground is weak, sloping, or not under the owner’s control',
+          'Repair or painting of upper floors only, where a full-height scaffold would be wasteful'
+        ]
+      },
+      {
+        heading: 'Cantilever vs conventional scaffolding',
+        table: {
+          headers: ['Point', 'Cantilever scaffolding', 'Conventional (ground-supported) scaffolding'],
+          rows: [
+            ['Support', 'Needles or brackets projecting from the building', 'Base plates on firm ground below'],
+            ['Ground below', 'Stays clear', 'Occupied by standards and base plates'],
+            ['Load path', 'Into the building structure through anchors and bearings', 'Straight down into the ground'],
+            ['Design', 'Site-specific temporary works design normally needed', 'Standard configurations often follow system guidance'],
+            ['Erection', 'More complex; needles installed and checked before scaffold goes up', 'Simpler, built up from the ground lift by lift'],
+            ['Typical use', 'Upper-floor work over roads, shops or podiums', 'Most painting, repair and construction work']
+          ]
+        }
       },
       {
         heading: 'Advantages and limitations',
         table: {
-          headers: ['Potential advantage', 'Important limitation'],
+          headers: ['Advantages', 'Limitations'],
           rows: [
-            ['Can keep selected ground-level space clear', 'Loads are transferred into the existing structure'],
-            ['Can provide access where ordinary standards cannot be founded', 'Usually requires project-specific design and verified connections'],
-            ['Can serve localised upper-level work', 'Erection and dismantling can involve complex temporary stages'],
-            ['May avoid work around some ground obstructions', 'It is not a general substitute for a simpler supported scaffold']
+            ['Keeps roads, footpaths and entrances open', 'Loads go into the existing structure, which must be verified'],
+            ['Gives access where standards cannot be founded', 'Needs project-specific design and checked anchorage'],
+            ['Avoids a full-height scaffold for upper-floor work', 'Erection and dismantling have more complex temporary stages'],
+            ['Can work over canopies, setbacks and podiums', 'Not a substitute for a simple supported scaffold where ground is available']
           ]
         }
       },
       {
         heading: 'Cantilever scaffold safety considerations',
+        bullets: [
+          'Have a competent person confirm the supporting structure and the design before erection',
+          'Install and check needles and anchors before any scaffold is built on them',
+          'Never remove or move needles, anchors, props or ties without the designer’s approval',
+          'Do not overload platforms or store material beyond what the design allows',
+          'Protect the public area below with netting, fans or a protection deck, and barricade during erection and dismantling',
+          'Use trained erectors with fall protection while the structure is incomplete',
+          'Inspect after erection, at regular intervals, and after heavy rain or strong wind, and record the inspections'
+        ],
         paragraphs: [
-          'The capacity and condition of the supporting building are critical. Connections, support spacing, platform loads, ties, wind and the effect of eccentric loads must be included in the design. Unauthorised movement of needles, brackets, anchors or ties can directly affect stability.',
-          'Erection should follow a planned sequence that protects workers while the structure is incomplete. The area below may also require segregation and falling-object controls.'
+          'The points below are a general checklist. They do not replace a site-specific engineering assessment or the Indian standards and regulations that apply to your project.'
+        ],
+        linksLabel: 'More on safety',
+        links: [
+          { path: '/scaffolding-safety', label: 'scaffolding safety and inspection guide' },
+          { path: '/suspended-scaffolding', label: 'suspended scaffolding' }
         ]
       },
       {
-        heading: 'When to choose another system',
+        heading: 'When another type of scaffolding is better',
         paragraphs: [
-          'If a firm, clear foundation is available, an H-frame, Cuplock or other supported system may be simpler. A suspended platform may be considered for certain façade tasks, but it introduces different support, hoist, rope and rescue requirements.',
-          'Shukla Scaffolding’s listed services focus on H-frame, MS H-frame, Cuplock, ladders, aluminium equipment and labour. Contact the business to discuss the actual Mumbai site; specialist configurations are confirmed only after scope review.'
+          'If firm, clear ground is available, an H-frame or Cuplock scaffold built from the ground is usually simpler and faster. For tall façades where only light work is needed (cleaning, glazing, sealing), a suspended platform may be considered, with its own rope, hoist and rescue requirements.',
+          'Shukla Scaffolding supplies H-frame, MS H-frame, Cuplock, MS pipes and clamps, props and aluminium towers on rent in Mumbai with erection and dismantling labour. If your site needs a cantilever arrangement, share drawings and photos; whether we can supply it is confirmed only after reviewing the scope and the design.'
+        ],
+        callout: 'Not sure whether your site needs cantilever or ordinary scaffolding? Send photos of the building and the area below on WhatsApp.',
+        calloutWhatsApp: 'Hello Shukla Scaffolding, I need advice on cantilever scaffolding for my site. Sending photos.',
+        linksLabel: 'Related services',
+        links: [
+          { path: '/types-of-scaffolding', label: 'all 8 types of scaffolding' },
+          { path: '/scaffolding-rental-mumbai', label: 'scaffolding on rent in Mumbai' },
+          { path: '/scaffolding-labour-mumbai', label: 'erection and dismantling labour' }
         ]
       }
     ],
     faqs: [
-      { question: 'Why is cantilever scaffolding used?', answer: 'It may be used when the ground below the work cannot support ordinary standards or must remain clear for access, traffic or other constraints.' },
-      { question: 'Does cantilever scaffolding require design?', answer: 'Because loads are transferred through projecting supports into another structure, a competent project-specific design is normally essential.' },
-      { question: 'Is a cantilever scaffold the same as a suspended scaffold?', answer: 'No. A cantilever scaffold bears on projecting structural supports; a suspended scaffold platform hangs from overhead supports using ropes or similar suspension equipment.' },
-      { question: 'Can any floor or wall support a cantilever scaffold?', answer: 'No. The supporting structure and connections must be verified for the loads and the complete temporary arrangement.' }
+      { question: 'What is cantilever scaffolding used for?', answer: 'It is used when the ground below the work cannot carry ordinary standards or must stay clear, for example above roads, footpaths, shop entrances, podiums or canopies, or for upper-floor work only.' },
+      { question: 'What are the types of cantilever scaffolding?', answer: 'The common types are the single-frame (needle) type, the independent or double-frame type, and bracket or proprietary cantilever systems fixed to the slab edge.' },
+      { question: 'Does cantilever scaffolding need a design?', answer: 'Yes. Because loads go into the building through projecting supports, a competent engineer should prepare a site-specific design covering the supporting structure, needles, anchorage, ties and platform loads.' },
+      { question: 'What is a needle in cantilever scaffolding?', answer: 'A needle is a steel beam that projects out from the building through an opening or from the slab edge. The scaffold stands on its outer end, and its inner end is anchored or propped to stop it lifting.' },
+      { question: 'Is a cantilever scaffold the same as a suspended scaffold?', answer: 'No. A cantilever scaffold stands on projecting supports. A suspended scaffold is a platform hung on ropes from roof-level supports and moved with hoists.' },
+      { question: 'Can any floor or wall support a cantilever scaffold?', answer: 'No. The slab, beam or wall and the connections must be checked for the loads of the complete temporary arrangement before use.' }
     ],
     relatedPaths: ['/types-of-scaffolding', '/suspended-scaffolding', '/scaffolding-safety', '/scaffolding-rental-mumbai']
   },
@@ -916,7 +1185,13 @@ export const seoPages = [
         heading: 'Choosing suspended or supported access',
         paragraphs: [
           'Supported H-frame or Cuplock scaffolding can provide wider multi-level platforms and continuous façade access where a suitable foundation is available. Suspended platforms can suit defined vertical work faces but require specialist overhead support and operational controls.',
+          'Where the ground below cannot be used but a supported scaffold is still preferred, a cantilever scaffold built on needles or brackets projecting from the building may be considered instead.',
           'Shukla Scaffolding’s published services focus on supported systems, aluminium equipment and erection or dismantling labour. Contact the business with the exact site requirement so availability and scope can be confirmed without assuming that a specialised suspended system is offered.'
+        ],
+        linksLabel: 'Compare alternatives',
+        links: [
+          { path: '/cantilever-scaffolding', label: 'cantilever scaffolding: design, components and uses' },
+          { path: '/h-frame-scaffolding', label: 'H-frame scaffolding' }
         ]
       }
     ],
@@ -946,7 +1221,9 @@ export const seoPages = [
     imageWidth: 1600,
     imageHeight: 1200,
     primaryKeyword: 'scaffolding on rent in Mumbai',
-    secondaryKeywords: ['scaffolding rental Mumbai', 'scaffolding rental services', 'scaffolding for rent near me', 'scaffolding rent', 'H-frame scaffolding on rent', 'Cuplock scaffolding rental Mumbai'],
+    secondaryKeywords: ['scaffolding rental Mumbai', 'scaffolding rental services', 'scaffolding on rent near me', 'scaffolding rental Mumbai price', 'H-frame scaffolding on rent', 'Cuplock scaffolding rental Mumbai'],
+    quoteForm: true,
+    quoteType: '',
     heroCta: 'whatsapp',
     heroCtaLabel: 'Request a Rental Quote',
     whatsAppMessage: 'Hello Shukla Scaffolding, I need a scaffolding rental quotation. My project location, working height, approximate length or area, system, rental dates and labour requirement are:',
@@ -1053,6 +1330,24 @@ export const seoPages = [
         ]
       },
       {
+        heading: 'Scaffolding rental price in Mumbai: what decides the cost',
+        paragraphs: [
+          'There is no single rate card for scaffolding rent, because every site needs a different system and quantity. The rental cost in Mumbai mainly depends on these points, so sharing them gets you an accurate figure quickly:'
+        ],
+        bullets: [
+          'Scaffolding type: H-frame, Cuplock, aluminium tower, MS pipes and clamps, or props and shuttering',
+          'Quantity: worked out from the working height, the length of each side and the number of levels',
+          'Rental duration: the dates you need the material on site, including likely monsoon delays',
+          'Site location and access: distance from our Sakinaka yard, lane width, vehicle timings and unloading',
+          'Labour: material only, or with erection and dismantling by our team'
+        ],
+        linksLabel: 'Read more',
+        links: [
+          { path: '/blog/scaffolding-rent-price-mumbai', label: 'how scaffolding rental cost is worked out' },
+          { path: '/blog/checklist-before-renting-scaffolding', label: 'checklist before renting' }
+        ]
+      },
+      {
         heading: 'How the Mumbai scaffolding rental process works',
         bullets: [
           'Share the project location, task, dimensions, duration and required system if known.',
@@ -1103,6 +1398,9 @@ export const seoPages = [
     faqs: [
       { question: 'Which scaffolding can I get on rent in Mumbai?', answer: 'Shukla Scaffolding rents out H-frame, MS H-frame, Cuplock, aluminium mobile towers in all heights, MS pipes and clamps, props, jacks, shuttering, ladders and accessories, according to the project and material availability.' },
       { question: 'How much is scaffolding rent in Mumbai?', answer: 'Scaffolding rent depends on the system, quantity, rental period, transport and whether erection and dismantling labour is included. Call or WhatsApp +91 99873 17357 with your site details for a project-specific rate.' },
+      { question: 'What is the scaffolding rental cost in Mumbai?', answer: 'The cost depends on the scaffolding type, quantity, rental duration, site location and whether labour is included, so there is no fixed rate that fits every site. Fill the quote form or WhatsApp your site details to +91 99873 17357 for a project-specific price.' },
+      { question: 'Do you provide scaffolding on rent near me?', answer: 'If your site is in Mumbai, Thane or Navi Mumbai, yes, subject to material availability and scheduling. We deliver from our yard in Sakinaka, Kurla West, which is close to Andheri, Powai, Ghatkopar and the Eastern and Western suburbs.' },
+      { question: 'Can I get Cuplock scaffolding on rent?', answer: 'Yes. Cuplock standards, ledgers and related components are available on rent in Mumbai, with or without erection and dismantling labour.' },
       { question: 'How long has Shukla Scaffolding been in business?', answer: 'Shukla Scaffolding has supplied scaffolding material and labour in Mumbai for more than 10 years, from its base in Sakinaka, Kurla West.' },
       { question: 'Can I rent scaffolding with erection labour?', answer: 'Yes. Erection and dismantling labour can be quoted with the material requirement after reviewing the site and scope.' },
       { question: 'What information is needed for a rental quotation?', answer: 'Share the project location, working height, approximate length or area, intended work, scaffold system if known, rental dates, access conditions and whether you need material only or material with labour. Photographs or drawings are helpful when available.' },
@@ -1114,6 +1412,7 @@ export const seoPages = [
   },
   {
     path: '/aluminium-scaffolding-on-rent-mumbai',
+    quoteType: 'aluminium-tower',
     kind: 'service',
     serviceType: 'Aluminium mobile scaffold tower rental',
     title: 'Aluminium Scaffolding on Rent in Mumbai | Mobile Tower',
@@ -1251,6 +1550,7 @@ export const seoPages = [
   },
   {
     path: '/scaffolding-material-mumbai',
+    quoteType: '',
     kind: 'service',
     serviceType: 'Scaffolding material supply and sales',
     title: 'Scaffolding Material Supplier in Mumbai | Rent & Sale',
@@ -1323,6 +1623,7 @@ export const seoPages = [
       }
     ],
     faqs: [
+      { question: 'Are you a scaffolding manufacturer in Mumbai?', answer: 'No. Shukla Scaffolding is a scaffolding supplier and rental company, not a manufacturer. From our base in Sakinaka we supply H-frame, MS H-frame, Cuplock, MS pipes and clamps, props, jacks, ladders and aluminium towers on rent or sale, with erection and dismantling labour if needed.' },
       { question: 'Do you sell scaffolding material in Mumbai?', answer: 'Yes. Selected H-frame, MS H-frame, Cuplock, ladders and accessories are available on a sale or rental basis according to quantity and availability.' },
       { question: 'Can I request material without labour?', answer: 'Yes. Material-only and material-with-labour scopes can be discussed separately so responsibilities are clear.' },
       { question: 'How is the required quantity calculated?', answer: 'Quantity depends on the planned scaffold layout, bay dimensions, levels, access, bases, braces, ties, platforms and protection—not only the total façade area.' },
@@ -1332,6 +1633,7 @@ export const seoPages = [
   },
   {
     path: '/scaffolding-labour-mumbai',
+    quoteType: 'labour',
     kind: 'service',
     serviceType: 'Scaffolding erection and dismantling labour',
     title: 'Scaffolding Labour in Mumbai | Erection & Dismantling',

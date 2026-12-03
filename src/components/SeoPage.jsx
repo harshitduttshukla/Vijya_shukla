@@ -1,8 +1,11 @@
+import { Fragment } from 'react';
 import { blogPostPages, guidePages, seoPageByPath, servicePages } from '../content/seoPages';
 
 const slugify = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const formatDate = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const kindLabel = (kind) => ({ service: 'Mumbai Service', blog: 'Blog', bloghub: 'Blog' }[kind] || 'Scaffolding Guide');
+import ScaffoldingQuoteForm from './ScaffoldingQuoteForm';
+import { commercialLinksFor } from '../content/commercialLinks';
 import { articleImageSizes, responsiveImageSrcSet } from '../utils/responsiveImages';
 
 function Breadcrumbs({ page }) {
@@ -78,6 +81,39 @@ function ContentSection({ section }) {
           ))}
         </div>
       )}
+      {section.subsections?.map((sub) => (
+        <div className="seo-subsection" id={sub.id || slugify(sub.heading)} key={sub.heading}>
+          <h3>{sub.heading}</h3>
+          {sub.image && (
+            <figure className="seo-inline-figure">
+              <img
+                src={sub.image.src}
+                srcSet={responsiveImageSrcSet(sub.image.src, sub.image.width)}
+                sizes="(max-width: 700px) calc(100vw - 32px), 420px"
+                alt={sub.image.alt}
+                width={sub.image.width}
+                height={sub.image.height}
+                loading="lazy"
+                decoding="async"
+              />
+              {sub.image.caption && <figcaption>{sub.image.caption}</figcaption>}
+            </figure>
+          )}
+          {sub.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          {sub.bullets && (
+            <ul>
+              {sub.bullets.map((item) => <li key={item}>{item}</li>)}
+            </ul>
+          )}
+        </div>
+      ))}
+      {section.callout && (
+        <aside className="seo-callout" aria-label="Scaffolding enquiry">
+          <p>{section.callout}</p>
+          <a className="btn" href="tel:+919987317357">Call +91 99873 17357</a>
+          <a className="text-link" href={`https://wa.me/919987317357?text=${encodeURIComponent(section.calloutWhatsApp || 'Hello Shukla Scaffolding, I need scaffolding for my site.')}`}>WhatsApp us →</a>
+        </aside>
+      )}
       {section.links?.length > 0 && (
         <p className="seo-section-links">
           <strong>{section.linksLabel || 'Related information'}:</strong>{' '}
@@ -90,6 +126,31 @@ function ContentSection({ section }) {
         </p>
       )}
     </section>
+  );
+}
+
+function MumbaiServicesBox({ path }) {
+  const box = commercialLinksFor(path);
+  return (
+    <aside className="seo-services-box" aria-labelledby="mumbai-services-box-heading">
+      <p id="mumbai-services-box-heading" className="seo-services-box-title">Scaffolding Services in Mumbai</p>
+      <p>{box.text}</p>
+      <ul>
+        {box.links.map((link) => <li key={link.path}><a href={`${link.path}/`}>{link.label} →</a></li>)}
+      </ul>
+      {box.areas.length > 0 && (
+        <p className="seo-services-areas">
+          Scaffolding on rent in:{' '}
+          {box.areas.map((link, index) => (
+            <span key={link.path}>{index > 0 && ' · '}<a href={`${link.path}/`}>{link.label}</a></span>
+          ))}
+        </p>
+      )}
+      <div className="seo-services-actions">
+        <a className="btn" href="tel:+919987317357">Call +91 99873 17357</a>
+        <a className="text-link" href="https://wa.me/919987317357">WhatsApp for a quote →</a>
+      </div>
+    </aside>
   );
 }
 
@@ -123,6 +184,11 @@ export default function SeoPage({ page }) {
     ? `https://wa.me/919987317357?text=${encodeURIComponent(page.whatsAppMessage)}`
     : 'https://wa.me/919987317357';
   const heroPrimaryHref = page.heroCta === 'whatsapp' ? whatsAppHref : '/#contact';
+  const quoteHref = page.quoteForm
+    ? '#quote-form'
+    : page.quoteType !== undefined
+      ? `/scaffolding-rental-mumbai/#quote-${page.quoteType || 'form'}`
+      : null;
 
   return (
     <main className="seo-page" id="main-content">
@@ -137,6 +203,7 @@ export default function SeoPage({ page }) {
               <div className="seo-hero-actions">
                 <a className="btn" href="tel:+919987317357">Call +91 99873 17357</a>
                 <a className="text-link seo-phone-link" href={heroPrimaryHref === '/#contact' ? whatsAppHref : heroPrimaryHref}>{page.heroCtaLabel || 'WhatsApp for a Quote'} →</a>
+                {quoteHref && <a className="text-link seo-phone-link" href={quoteHref}>Get a Quote Form →</a>}
               </div>
             </div>
             <figure>
@@ -167,9 +234,9 @@ export default function SeoPage({ page }) {
           )}
         </div>
 
-        {page.kind === 'blog' && page.sections.length > 4 && (
+        {(page.kind === 'blog' || page.kind === 'article') && page.sections.length > 5 && (
           <nav className="seo-toc" aria-label="Table of contents">
-            <strong>In this article</strong>
+            <strong>{page.kind === 'blog' ? 'In this article' : 'In this guide'}</strong>
             <ol>
               {page.sections.map((section) => (
                 <li key={section.heading}><a href={`#${section.id || slugify(section.heading)}`}>{section.heading}</a></li>
@@ -179,7 +246,12 @@ export default function SeoPage({ page }) {
         )}
 
         <div className="seo-article-body">
-          {page.sections.map((section) => <ContentSection section={section} key={section.heading} />)}
+          {page.sections.map((section, index) => (
+            <Fragment key={section.heading}>
+              <ContentSection section={section} />
+              {index === 0 && ['article', 'hub', 'blog'].includes(page.kind) && <MumbaiServicesBox path={page.path} />}
+            </Fragment>
+          ))}
         </div>
 
         {page.kind === 'hub' && (
@@ -226,6 +298,8 @@ export default function SeoPage({ page }) {
           </section>
         )}
 
+        {page.quoteForm && <ScaffoldingQuoteForm defaultType={page.quoteType} />}
+
         <section className="seo-faq" aria-labelledby="page-faq-heading">
           <span className="eyebrow">Practical Answers</span>
           <h2 id="page-faq-heading">Frequently Asked Questions</h2>
@@ -245,6 +319,7 @@ export default function SeoPage({ page }) {
           <p>{page.ctaText || 'Shukla Scaffolding provides material on rent and sale with erection and dismantling labour. Share the site location, working height, required system and expected duration for a project-specific quotation.'}</p>
           <div>
             <a className="btn" href={whatsAppHref}>{page.ctaButtonLabel || 'WhatsApp Your Requirement'}</a>
+            {quoteHref && <a className="text-link" href={quoteHref}>Fill the quote form →</a>}
             <a className="text-link" href="mailto:vijayshukla301@gmail.com">Email Shukla Scaffolding →</a>
           </div>
         </section>

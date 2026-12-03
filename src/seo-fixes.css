@@ -174,3 +174,54 @@
 }
 .seo-toc ol { margin: 8px 0 0; padding-left: 20px; }
 .seo-toc li { margin: 4px 0; }
+
+/* H3 subsections and inline enquiry callout inside guides */
+.seo-subsection { padding-top: 26px; }
+.seo-subsection h3 { margin: 0 0 8px; color: var(--navy); font: 700 22px/1.35 Poppins, sans-serif; }
+.seo-inline-figure { float: right; width: min(42%, 340px); margin: 6px 0 14px 24px; }
+.seo-inline-figure img { width: 100%; height: auto; border-radius: 12px; }
+.seo-inline-figure figcaption { margin-top: 6px; color: #747e87; font-size: 11px; line-height: 1.5; }
+.seo-subsection::after { content: ''; display: block; clear: both; }
+.seo-callout { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin: 30px 0 0; padding: 22px 24px; border-left: 4px solid var(--orange); border-radius: 10px; background: #f6f7f8; }
+.seo-callout p { flex: 1 1 100%; margin: 0 !important; color: var(--navy) !important; font-weight: 600; }
+.seo-callout .text-link { color: var(--navy); }
+@media (max-width: 650px) {
+  .seo-inline-figure { float: none; width: 100%; margin: 10px 0 14px; }
+  .seo-callout .btn { width: 100%; }
+}
+
+/* Mumbai services box shown after the first section of guides and posts */
+.seo-services-box { margin: 40px 0 0; padding: 26px 28px; border: 1px solid #e1e5e8; border-top: 4px solid var(--orange); border-radius: 12px; background: #fff; box-shadow: 0 14px 35px #0a21550c; }
+.seo-services-box .seo-services-box-title { margin: 0 0 8px; color: var(--navy); font: 700 20px/1.35 Poppins, sans-serif; }
+.seo-services-box p { margin: 8px 0; color: #56636c; font-size: 15px; line-height: 1.7; }
+.seo-services-box ul { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 14px 0; padding: 0; list-style: none; }
+.seo-services-box ul a { color: var(--navy); font-weight: 700; text-decoration: underline; text-decoration-color: #f6580166; text-underline-offset: 4px; }
+.seo-services-box ul a:hover, .seo-services-areas a:hover { color: var(--orange); }
+.seo-services-areas { font-size: 13px !important; }
+.seo-services-areas a { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+.seo-services-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 16px; }
+.seo-services-actions .text-link { color: var(--navy); }
+@media (max-width: 650px) { .seo-services-box { padding: 22px 18px; } .seo-services-actions .btn { width: 100%; } }
+
+/* WhatsApp quotation form */
+.quote-form-wrap { margin-top: 80px; padding: 40px; border: 1px solid #e1e5e8; border-top: 5px solid var(--orange); border-radius: 18px; background: #fff; box-shadow: 0 18px 45px #0a215512; scroll-margin-top: 90px; }
+.quote-form-wrap h2 { margin: 6px 0 10px; color: var(--navy); font: 700 clamp(26px, 3.4vw, 36px)/1.25 Poppins, sans-serif; letter-spacing: -.5px; }
+.quote-intro { margin: 0 0 24px; color: #56636c; font-size: 15px; line-height: 1.7; }
+.quote-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 22px; }
+.quote-grid label { display: flex; flex-direction: column; gap: 7px; color: var(--navy); font-size: 13px; font-weight: 700; }
+.quote-grid .quote-wide { grid-column: 1 / -1; }
+.quote-grid input, .quote-grid select, .quote-grid textarea { width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid #cfd6dc; border-radius: 10px; background: #fff; color: var(--ink); font: 500 15px/1.5 inherit; font-family: inherit; }
+.quote-grid textarea { resize: vertical; }
+.quote-grid input:focus, .quote-grid select:focus, .quote-grid textarea:focus { outline: 3px solid #ffb27f; outline-offset: 1px; border-color: var(--orange); }
+.quote-grid [aria-invalid="true"] { border-color: #c62828; background: #fff8f8; }
+.quote-error { color: #b3261e; font-size: 12.5px; font-weight: 600; }
+.quote-notice { margin: 22px 0 16px; padding: 14px 16px; border-radius: 10px; background: #f6f7f8; color: #4f5d68; font-size: 13px; line-height: 1.65; }
+.quote-submit { border: 0; cursor: pointer; font-family: inherit; }
+.quote-status { min-height: 1em; margin: 14px 0 0; color: var(--navy); font-size: 14px; font-weight: 600; }
+@media (max-width: 650px) {
+  .quote-form-wrap { margin-top: 60px; padding: 26px 18px; }
+  .quote-grid { grid-template-columns: 1fr; }
+  .quote-submit { width: 100%; }
+}
+
+.quote-anchor { display: block; height: 0; scroll-margin-top: 90px; }
